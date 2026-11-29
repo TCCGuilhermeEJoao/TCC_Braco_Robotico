@@ -352,11 +352,11 @@ static const Axis_t axes[NUM_AXES] =
  * MOTOR4 = eixo 4 (NEMA 14 JK35HS34-1004): 70% da corrente de trabalho. */
 static const uint8_t hold_percent[NUM_AXES] =
 {
-  40U,			  /* MOTOR0 */
+  40U,	 /* MOTOR0 */
   50U,   /* MOTOR1 */
   50U,   /* MOTOR2 (_1 e _2) */
-  60U,			  /* MOTOR3 */
-  80U,            /* MOTOR4 - eixo 4 */
+  60U,	 /* MOTOR3 */
+  80U,   /* MOTOR4 - eixo 4 */
   50U,   /* MOTOR5 */
 };
 
