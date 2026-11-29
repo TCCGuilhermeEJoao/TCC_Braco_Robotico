@@ -1,2 +1,3 @@
+Neste repositório possui a lista de materiais utilizados no projeto, a pinagem dos componentes externos a placa e o código criado na plataforma STMCubeIDE.
 O repósitório é dedicado ao TCC realizado no Centro Universitário Católica de Santa Catarina, com o objetivo da alteração de um microcontrolador Arduino MEGA para um STM32 em conjunto com drivers TMC de um projeto ja realizado pela BNC3D, o qual se intitula como BCN3D Moveo. O projeto consiste em um braço robótico feito em impressão 3D com motores de passo controlando cada eixo.
 As adaptações elétricas foram realizadas com o intuido de melhorar o projeto e garantir a melhor eficiência do robô, buscando redução de energia gasta nos movimento e maior precisão e confiabilidade dos passos.
